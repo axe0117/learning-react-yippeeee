@@ -1,0 +1,39 @@
+<html>
+    <body>
+        <!-- unique div id for targeting -->
+        <div id="app">
+            <!--react is the core React library-->
+            <!--react-dom provides the DOM specific methods that enable you to use React with the DOM-->
+            <!--this is how you add both the react and react-dom scripts-->
+            <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+            <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+            <!--adding script tag to write js in the html file-->
+            <!-- <script type="text/javascript">
+                //use DOM method getElementById to select the div with the id "app"
+                const app = document.getElementById('app');
+
+                //create h1 element
+                const header = document.createElement('h1');
+
+                //Create a new text node for the h1 element
+                const text = 'Develop. Preview. Ship.';
+                const headerContent = document.createText(text);
+
+                //Append the text to the h1 element
+                header.appendChild(headerContent);
+
+                //Place the h1 element inside the div
+                app.appendChild(header);
+            </script> -->
+            
+            <!--we need to add Babel Script to transform jsx code to js code-->
+            <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+            <!--we need to specify to Babel that this is the jsx code to transform-->
+            <script type="text/jsx">
+                const app = document.getElementById('app');
+                const root = ReactDOM.createRoot(app);
+                root.render(<h1>Develop. Preview. Ship.</h1>);
+            </script>
+        </div>
+    </body>
+</html>
